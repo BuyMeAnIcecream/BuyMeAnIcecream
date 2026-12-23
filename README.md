@@ -14,7 +14,7 @@ For *Tutankhamun: Enter the Tomb* I made the piece work as an Unreal Engine VR e
 
 - **Agents for a dev team.** At VolunteerAlly I built "deputy", a Claude Code automation that reviews pull requests, addresses review comments, resolves merge conflicts and fixes assigned bugs. It became the team's review workflow, and the median wait for a first review went from 4.6 hours to 0.6.
 - **ML rotoscoping.** At The Third Floor I built a PyTorch segmentation tool that automates rotoscoping and saves artists about three hours a shot.
-- **Medical imaging.** A side project that grew out of Stanford's AI in Healthcare specialization: a CNN that tells healthy lungs from viral and bacterial pneumonia on CT scans (88% accuracy), served through a small Flask API. The earlier X-ray experiments are in [tensorflow-scripting](https://github.com/BuyMeAnIcecream/tensorflow-scripting).
+- **Medical imaging.** A side project from the time of Stanford's AI in Healthcare specialization, rebuilt in PyTorch in 2026: a model that tells healthy, bacterial and viral pneumonia apart on children's chest X-rays. It gets 91.7% right on the official test set and 80.5% on held-out patients from the training set. Along the way it had to unlearn two shortcuts, judging the corners of the picture and how it was framed. A learning project, not a medical tool: [pneumonia-xray](https://github.com/BuyMeAnIcecream/pneumonia-xray).
 
 ## Certifications
 
